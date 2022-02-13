@@ -15,6 +15,8 @@ How to set up database triggers:
 * Google Knowledge Graph API
   * Returns classifying information based on search terms.
   * [https://developers.google.com/knowledge-graph/reference/rest/v1/](https://developers.google.com/knowledge-graph/reference/rest/v1/)
+    * Can specify query types ie ProductModel, Movie, TVSeries, Book
+    * No API key yet
 
 * WolframAlpha
   * Returns tons of classifying information based on search terms 
@@ -22,3 +24,4 @@ How to set up database triggers:
     * Use options Plain Text, JSON
     * Check queryresult.datatypes
     * Good for books, movies, tv shows
+    * Logan has API key
